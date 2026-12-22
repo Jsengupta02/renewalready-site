@@ -2,8 +2,8 @@
 window.RR = {
   brand: "RenewalReady",
   // Legal identity of the seller. UK law requires these to be shown before launch.
-  traderName: "[Legal name of the seller to be added before launch]",
-  traderAddress: "[Business address to be added before launch]",
+  traderName: "Joseph Sengupta",
+  traderAddress: "1 Yew Tree Close, Bishop Sutton, BS39 5UG",
   email: "[Contact email to be added before launch]",
   // Stripe Payment Links. Leave as "" until they exist; the buttons then show "Ordering opens soon".
   payPack: "",
