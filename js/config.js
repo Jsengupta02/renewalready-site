@@ -6,7 +6,7 @@ window.RR = {
   traderAddress: "1 Yew Tree Close, Bishop Sutton, BS39 5UG",
   email: "renewalready2026@gmail.com",
   // Stripe Payment Links. Leave as "" until they exist; the buttons then show "Ordering opens soon".
-  payPack: "",
+  payPack: "https://buy.stripe.com/fZu28r18N3vEg4T8YygEg02",
   payCheck: "https://buy.stripe.com/dRm8wP3gV1nw3i7a2CgEg00",
   pricePack: 49,
   priceCheck: 149,
