@@ -4,7 +4,7 @@ window.RR = {
   // Legal identity of the seller. UK law requires these to be shown before launch.
   traderName: "Joseph Sengupta",
   traderAddress: "1 Yew Tree Close, Bishop Sutton, BS39 5UG",
-  email: "[Contact email to be added before launch]",
+  email: "renewalready2026@gmail.com",
   // Stripe Payment Links. Leave as "" until they exist; the buttons then show "Ordering opens soon".
   payPack: "",
   payCheck: "",
