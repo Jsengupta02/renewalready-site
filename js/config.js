@@ -7,7 +7,7 @@ window.RR = {
   email: "renewalready2026@gmail.com",
   // Stripe Payment Links. Leave as "" until they exist; the buttons then show "Ordering opens soon".
   payPack: "",
-  payCheck: "",
+  payCheck: "https://buy.stripe.com/dRm8wP3gV1nw3i7a2CgEg00",
   pricePack: 49,
   priceCheck: 149,
   turnaround: "2 working days",
