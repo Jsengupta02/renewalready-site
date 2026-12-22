@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free subscription rules check: RenewalReady</title>
+<meta name="claude:search" content="A free self-check for UK businesses that sell subscriptions to consumers. The visitor answers yes, no or not sure to a checklist of questions about their sign-up screen, reminder emails, cancellation route and cooling-off notices, then sees each gap with the rule behind it and what to change. Light page with navy text; answers stay in the browser.">
+<meta name="description" content="Answer a short checklist about your sign-up, reminders and cancellation route and see where you fall short of the UK subscription contract rules that apply from 1 January 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span>Renewal</span>Ready</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html#rules">The rules</a></li>
+        <li><a href="check.html" aria-current="page">Free check</a></li>
+        <li><a href="index.html#prices">Prices</a></li>
+        <li><a href="sample-report.html">Sample report</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" class="check">
+  <div class="wrap">
+    <h1 id="title" tabindex="-1">Check your subscription against the 1 January rules</h1>
+    <p class="lede" id="intro" style="margin-top:0.9rem">Answer for the plan most of your customers buy. It takes about five minutes. Nothing is sent anywhere: your answers stay in this browser.</p>
+    <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+    <form id="form" class="panel" novalidate>
+      <div id="stage" aria-live="polite"></div>
+      <p class="error" id="error" role="alert" hidden></p>
+      <div class="nav">
+        <button type="button" class="btn quiet" id="back" hidden>Back</button>
+        <button type="submit" class="btn" id="next">Continue</button>
+      </div>
+    </form>
+    <div id="results" hidden></div>
+    <noscript><p class="note">This check needs JavaScript. The full checklist is in the official guidance linked in the footer.</p></noscript>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <p><strong>RenewalReady</strong> is a trading name of <span data-rr="traderName"></span>, <span data-rr="traderAddress"></span>. Contact: <a data-rr-email href="#"></a></p>
+      <p style="margin-top:0.7rem">This check is a guide based on the Department for Business and Trade guidance of December 2026. It is not legal advice. Contains public sector information licensed under the Open Government Licence v3.0.</p>
+    </div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="terms.html">Terms of service</a></li>
+      <li><a href="privacy.html">Privacy notice</a></li>
+      <li><a href="https://assets.publishing.service.gov.uk/media/6acf97da2de3184ccf8b814e/subscription-contracts-rules-guidance.pdf">The official guidance (PDF)</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/rules.js"></script>
+<script src="js/site.js"></script>
+<script src="js/check.js"></script>
+</body>
+</html>
